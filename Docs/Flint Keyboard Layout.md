@@ -38,9 +38,21 @@ Flint brings together ideas from three layouts:
 
 ### Row breakdown
 
-- **Home row:** I kept much of the familiar Colemak-DH and Pine v4 arrangement on the left (<kbd>N</kbd> <kbd>R</kbd> <kbd>S</kbd> <kbd>T</kbd>). On the right, <kbd>H</kbd> <kbd>E</kbd> <kbd>A</kbd> <kbd>I</kbd> follows Graphite’s vowel-block structure.
-- **Top row:** I used the widely respected “boulevard” arrangement on the left hand: <kbd>B</kbd> <kbd>L</kbd> <kbd>C</kbd> <kbd>D</kbd> followed by <kbd>V</kbd>. Putting <kbd>V</kbd> on the top row avoids top-to-bottom scissor jumps in common English *lv* sequences such as *involve* and *resolve*. Polish and Hungarian *cz*, *cs*, *sz* combinations rely on some alternate fingering to avoid SFBs.
-- **Bottom row:** I moved less frequently used keys to pinky, ring, and middle-finger extensions, while keeping the index fingers slightly curled to reduce strain.
+#### Home row
+
+I kept much of the familiar Colemak-DH and Pine v4 arrangement on the left (<kbd>N</kbd> <kbd>R</kbd> <kbd>S</kbd> <kbd>T</kbd>). On the right, <kbd>H</kbd> <kbd>E</kbd> <kbd>A</kbd> <kbd>I</kbd> follows Graphite’s vowel-block structure.
+
+#### Top row
+
+I adapted a variant of the “boulevard” arrangement for my current layout. The left-hand top row is <kbd>B</kbd> <kbd>L</kbd> <kbd>C</kbd> <kbd>M</kbd> <kbd>W</kbd>. With <kbd>V</kbd> on the bottom row, the *lv* sequence in words like *involve* and *resolve* can feel like a top-to-bottom scissor. If that motion feels uncomfortable, swapping <kbd>W</kbd> and <kbd>V</kbd> is an option.
+
+Polish and Hungarian *cz*, *cs*, *sz* combinations rely on some alternate fingering to avoid SFBs.
+
+#### Bottom row
+
+I moved less frequently used keys to pinky, ring, and middle-finger extensions, while keeping the index fingers slightly curled to reduce strain.
+
+<kbd>D</kbd> and <kbd>V</kbd> retain their familiar positions from Colemak-DH.
 
 ## Multilingual mechanics
 
@@ -55,6 +67,7 @@ No layout is without compromises, especially when balancing three languages:
 - **Central finger load:** Flint inherits Pine’s and Colemak’s heavier use of the index and middle fingers, favoring those stronger central fingers over Graphite’s greater reliance on the ring and pinky fingers.
 - **Right-index SFBs:** Flint retains Graphite’s right-index dynamics, so bigrams such as *ph*, *fy*, *py*, and *pk* remain same-finger movements.
 - **SFBs in the other languages:** Keeping Pine’s left-hand home row (<kbd>N</kbd> <kbd>R</kbd> <kbd>S</kbd> <kbd>T</kbd>) creates some friction in Polish and Hungarian sequences such as *cs*, *ść*, *cz*, and *wd*. Alternate fingering can help mitigate it.
+- **Left index inner column:** Of the arrangements I’ve tried, `M > G > D` gives me the least awkward row jumps. I find `D > M > G` especially comfortable for *ng* bigrams, while `D > G > M` works well for *sm* bigrams.
 
 ## Lineage and acknowledgments
 
