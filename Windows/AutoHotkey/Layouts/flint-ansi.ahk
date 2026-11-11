@@ -19,11 +19,11 @@
  *      ,---,---,---,---,---,---,---,---,---,---,---,---,---,-------.
  *      | ` | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | [ | ] |Backspc|
  *      |---'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-----|
- *      | Tab | B | L | C | M | W | - | F | U | O | Q | ; | = | \   |
+ *      | Tab | B | L | C | M | Z | - | F | U | O | Q | ; | = | \   |
  *      |-----',--',--',--',--',--',--',--',--',--',--',--',--'-----|
  *      |CapsLk| N | R | S | T | G | Y | H | E | A | I | , | Enter  |
  *      |------'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'-,-'--------|
- *      |  Shift | J | Z | D | V | X | K | P | ' | . | / | Shift    |
+ *      |  Shift | J | W | D | V | X | K | P | ' | . | / | Shift    |
  *      |------,-'-,-'--,'---'---'---'---'---'-,-'--,'--,'---,------|
  *      | Ctrl |Win|Alt | Space                | Alt|Win|Menu| Ctrl |
  *      `------'---'----'----------------------'----'---'----'------'
@@ -72,7 +72,7 @@ sc010::b        ;; QWERTY qQ
 sc011::l        ;; QWERTY wW
 sc012::c        ;; QWERTY eE
 sc013::m        ;; QWERTY rR
-sc014::w        ;; QWERTY tT
+sc014::z        ;; QWERTY tT
 sc015::vkBD     ;; QWERTY yY
 sc016::f        ;; QWERTY uU
 sc017::u        ;; QWERTY iI
@@ -97,7 +97,7 @@ sc028::vkBC     ;; QWERTY '"
 
 ;; Bottom Row
 sc02C::j        ;; QWERTY zZ
-sc02D::z        ;; QWERTY xX
+sc02D::w        ;; QWERTY xX
 sc02E::d        ;; QWERTY cC
 sc02F::v        ;; QWERTY vV
 sc030::x        ;; QWERTY bB
