@@ -4,8 +4,9 @@
 
 <div align="center">
 
-![Flint keyboard layout](../Assets/Images/Keyboard%20Layouts/flint-ansi.png)  
-_Flint keymap for ANSI 101/104-key keyboards_
+![Flint keyboard layout](../Assets/Images/Keyboard%20Layouts/flint-ansi.png)
+
+*Flint keymap for ANSI 101/104-key keyboards*
 
 </div>
 
@@ -66,6 +67,78 @@ No layout is without compromises, especially when balancing three languages:
 - **Right-index SFBs:** Flint retains Graphite’s right-index dynamics, so bigrams such as *ph*, *fy*, *py*, and *pk* remain same-finger movements.
 - **SFBs in the other languages:** Keeping Pine’s left-hand home row (<kbd>N</kbd> <kbd>R</kbd> <kbd>S</kbd> <kbd>T</kbd>) creates some friction in Polish and Hungarian sequences such as *cs*, *ść*, and *wd*. Alternate fingering can help mitigate it.
 - **Left index inner column:** Of the arrangements I’ve tried, `M > G > D` gives me the least awkward row jumps. I find `D > M > G` especially comfortable for *ng* bigrams, while `D > G > M` works well for *sm* bigrams.
+
+## Statistics
+
+### Colemak Mod-DH – Keyboard Analysis Tool
+
+<div align="center">
+
+![Flint - English statistics](../Assets/Images/Keyboard%20Layouts/Stats/colemak-mod-dh-keyboard-analysis-tool-flint-english.png)
+
+*English language statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+<div align="center">
+
+![Flint - Polish statistics](../Assets/Images/Keyboard%20Layouts/Stats/colemak-mod-dh-keyboard-analysis-tool-flint-polish.png)
+
+*Polish language statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+### AKL.gg Mana2 Engine
+
+<div align="center">
+
+![Flint - English statistics](../Assets/Images/Keyboard%20Layouts/Stats/akl.gg-mana2-flint-english.png)
+
+*English language statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+<div align="center">
+
+![Flint - Polish statistics](../Assets/Images/Keyboard%20Layouts/Stats/akl.gg-mana2-flint-polish.png)
+
+*Polish language statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+### patorjk’s Keyboard Layout Analyzer
+
+<div align="center">
+
+![Flint - Alice in Wonderland, Chapter 1 English distance statistics](../Assets/Images/Keyboard%20Layouts/Stats/patorjk-keyboard-layout-analyzer-distance-flint-alice.png)
+
+*Alice in Wonderland, Chapter 1 English language distance statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+<div align="center">
+
+![Flint - Alice in Wonderland, Chapter 1 English finger usage statistics](../Assets/Images/Keyboard%20Layouts/Stats/patorjk-keyboard-layout-analyzer-fingers-flint-alice.png)
+
+*Alice in Wonderland, Chapter 1 English language finger usage statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+<div align="center">
+
+![Flint - Alice in Wonderland, Chapter 1 English row usage statistics](../Assets/Images/Keyboard%20Layouts/Stats/patorjk-keyboard-layout-analyzer-rows-flint-alice.png)
+
+*Alice in Wonderland, Chapter 1 English language row usage statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
+
+<div align="center">
+
+![Flint - Alice in Wonderland, Chapter 1 English heat map statistics](../Assets/Images/Keyboard%20Layouts/Stats/patorjk-keyboard-layout-analyzer-heat-flint-alice.png)
+
+*Alice in Wonderland, Chapter 1 English language heat map statistics for the Flint keyboard layout on ANSI 101/104-key keyboards*
+
+</div>
 
 ## Lineage and acknowledgments
 

@@ -182,7 +182,7 @@
   cut C-x
   mmu micmute
   pst C-v
-  rdo C-y ;; Linux: C-S-z in some desktop environments.
+  rdo C-y ;; Linux: `C-S-z' in some desktop environments.
   udo C-z
 
   ;; Symbols Layer Shorthands
