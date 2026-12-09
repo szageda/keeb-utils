@@ -27,7 +27,7 @@ Most layout generators optimize heavily for a single language, typically English
 Flint brings together ideas from three layouts:
 
 - **Pine v4 (structural base and fluid rolls):** I used Pine’s structure as a foundation, then reworked the letter keys to account for practical letter use across multiple languages rather than single-corpus benchmarks.
-- **Graphite (hand alternation and rhythm):** I drew on Graphite’s approach of placing primary vowels and frequent consonants on opposite hands, aiming for a balanced typing rhythm across all three languages.
+- **Graphite (what felt comfortable):** I drew on Graphite’s approach for the right-index cluster.
 - **Colemak-DH (tactile familiarity and low strain):** After a decade of muscle memory, I wanted to keep strong index- and middle-finger engagement while avoiding uncomfortable lateral reaches between inner columns.
 
 ### Key principles
